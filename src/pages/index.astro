@@ -1,0 +1,13 @@
+---
+import Layout from "../layouts/Layout.astro";
+import FormEditor from "@/components/editor/FormEditor.vue";
+---
+
+<Layout title="Schema Gen">
+	<main class="container mx-auto py-6 h-screen flex flex-col">
+		<div class="flex items-center justify-between mb-4">
+			<h1 class="text-2xl font-bold">Generador de Esquemas</h1>
+		</div>
+		<FormEditor client:only="vue" />
+	</main>
+</Layout>
